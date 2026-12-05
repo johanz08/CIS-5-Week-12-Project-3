@@ -11,7 +11,7 @@ void countGrades(const int scores[], int n,
                  int& a, int& b, int& c, int& d, int& failing) {
   a = 0;
   b = 0;
-  c = 0;z
+  c = 0;
   d = 0;
   failing = 0;
 
